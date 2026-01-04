@@ -1,0 +1,9 @@
+[package]
+name = "nrf52833-pac-hello-world"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m-rt = "0.7.5"
+nrf52833-pac = { path = "../pacs/nrf52833-hand-generated-pac" }
+panic-halt = "1.0.0"
